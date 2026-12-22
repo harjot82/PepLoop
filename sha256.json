@@ -1,0 +1,15 @@
+{
+  "figures/AUPRC.png": "dd72db1008c58e96a8267b70aa0f5e8e011e663675cdeb07f1c5c4267a44254b",
+  "figures/AUROC.png": "42fa0fd09db1bfa224d776bd5b091a86d1909ceeefdec1c580da08a28033bd3e",
+  "figures/Brier.png": "98579e0d6960eaf8989d621c43eb1e062f844fd96e4ffd8fb06f829cc9f42017",
+  "figures/cluster_holdout_curves.png": "9723581c686ea0e94a2b8565fb0b7b36dea5857e9817b2474d5e5ca4094b9809",
+  "results/audit.json": "8620c3fd46642cda0e5829e917de65ae1901b3dae243a5c5dee8071a49525749",
+  "results/macro_enrichment.csv": "dbb5854e680df6ab195774882e6c74a126320d4de130d400f7441b931f89a660",
+  "results/metrics.csv": "984b54054cad001691cba9d65bd02ff2eae68044f4985249b5d969fc73fefdde",
+  "results/pairs.csv.gz": "a229c68c106c0fec198c10f61c983d5c2fea0e3c0cad95ddb9b1c38fd22b7c84",
+  "results/predictions.csv.gz": "23859e5f2d622fd7782aea9c20a779a69f7116232749b12861c10d8b44033e60",
+  "results/provenance.json": "1d8c6f60c99d1f7f89bded948708c004d33ea3069328aa24f24ad873bb5308ee",
+  "results/ranking_by_allele.csv": "5fc4adadbc2217d87a352533cc561c496fa243b035ab449a6de50d804f642b7c",
+  "results/splits.csv.gz": "272d4a5ea53222f1eb3e74edfb7d9423a1c8febd120eeec59d4ab675557c8e4e",
+  "results/summary.csv": "f7a9c7c0ecbd3a3525a2bf10c10cc1b4be47f2f755eda5a0e1f88d88836ac942"
+}

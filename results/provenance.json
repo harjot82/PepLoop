@@ -1,0 +1,22 @@
+{
+  "source": {
+    "repo": "kunikohunter/PepBind3D",
+    "revision": "3267c9c3a0098b4733ab4df6b9509e5939186dab",
+    "metadata_sha256": "ce4e1094099fe282f1f1b3b72f1b85e9030c7fd528df5a63f1504c8e93e764b7",
+    "license": "CC BY 4.0",
+    "doi": "10.57967/hf/10466"
+  },
+  "seeds": [
+    17,
+    42,
+    73
+  ],
+  "threshold_nM": 500.0,
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0"
+  },
+  "status": "COMPLETE"
+}

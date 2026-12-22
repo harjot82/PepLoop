@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "Saved Colab outputs only; no model refits or source-data redownload.",
+  "hashes_verified": 13,
+  "unique_pairs": 13162,
+  "benchmark_evaluations": 30,
+  "prediction_rows": 78580,
+  "ranking_rows": 425,
+  "split_checks": [
+    {
+      "split": "random_pair",
+      "seed": 17,
+      "train_pairs": 10529,
+      "test_pairs": 2633,
+      "shared_peptides": 1326,
+      "shared_one_substitution_masks": 11941
+    },
+    {
+      "split": "random_pair",
+      "seed": 42,
+      "train_pairs": 10529,
+      "test_pairs": 2633,
+      "shared_peptides": 1330,
+      "shared_one_substitution_masks": 11975
+    },
+    {
+      "split": "random_pair",
+      "seed": 73,
+      "train_pairs": 10529,
+      "test_pairs": 2633,
+      "shared_peptides": 1338,
+      "shared_one_substitution_masks": 12043
+    },
+    {
+      "split": "sequence_cluster",
+      "seed": 17,
+      "train_pairs": 10567,
+      "test_pairs": 2595,
+      "shared_peptides": 0,
+      "shared_one_substitution_masks": 0
+    },
+    {
+      "split": "sequence_cluster",
+      "seed": 42,
+      "train_pairs": 10552,
+      "test_pairs": 2610,
+      "shared_peptides": 0,
+      "shared_one_substitution_masks": 0
+    },
+    {
+      "split": "sequence_cluster",
+      "seed": 73,
+      "train_pairs": 10550,
+      "test_pairs": 2612,
+      "shared_peptides": 0,
+      "shared_one_substitution_masks": 0
+    }
+  ],
+  "checks": [
+    "Canonical peptide sequences and labels",
+    "No pair overlap",
+    "No exact or one-substitution sequence overlap in clustered holdouts",
+    "All prediction IDs match test partition",
+    "All 30 AUROC, AUPRC and Brier metrics recalculated",
+    "Per-allele top-10% screening enrichment and macro-averages recalculated",
+    "Summary means and sample SD recalculated"
+  ]
+}

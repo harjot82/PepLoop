@@ -1,0 +1,12 @@
+{
+  "raw_rows": 118985,
+  "eligible_rows": 13164,
+  "conflicting_rows_removed": 2,
+  "duplicate_rows_collapsed": 0,
+  "unique_pairs": 13162,
+  "peptides": 5710,
+  "alleles": 46,
+  "positives": 4938,
+  "clusters": 5559,
+  "largest_cluster_pairs": 32
+}
